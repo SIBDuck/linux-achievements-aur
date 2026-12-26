@@ -9,7 +9,7 @@ license=('AGPL-3.0-or-later')
 depends=('python' 'python-watchdog' 'python-psutil')
 makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('77c8c7bfc0414f32e212409a6ef77f4691d2f66924c8aeba8dbb09df61e662ab')
+sha256sums=('378c48886ad08a1df8e6edf8fb6fc9bfe76cbabec7c8b17265ee804738f6bb19')
 build(){
     cd "${srcdir}/${pkgname}-${pkgver}"
     python -m build --wheel --no-isolation
