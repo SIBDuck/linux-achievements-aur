@@ -9,13 +9,13 @@ license=('AGPL-3.0-or-later')
 depends=('python' 'python-watchdog' 'python-psutil')
 makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('a7b3bcf5cc58f8a92821982e97893f5fe1c04568acb084618b392874d68c3662')
+sha256sums=('77c8c7bfc0414f32e212409a6ef77f4691d2f66924c8aeba8dbb09df61e662ab')
 build(){
     cd "${srcdir}/${pkgname}-${pkgver}"
     python -m build --wheel --no-isolation
 }
 package() {
-    cd "${srcdir}/Linux-Achievements-${pkgver}"
+    cd "${srcdir}/linux-achievements-${pkgver}"
     python -m installer --destdir="${pkgdir}" dist/*.whl
     install -Dm644 LICENSE "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
     install -Dm644 assets/services/lad.service "${pkgdir}/usr/lib/systemd/user/lad.service"
