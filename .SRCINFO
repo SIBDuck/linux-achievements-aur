@@ -13,6 +13,6 @@ pkgbase = linux-achievements
 	depends = python-watchdog
 	depends = python-psutil
 	source = linux-achievements-1.0.0.tar.gz::https://github.com/SIBDuck/linux-achievements/archive/refs/tags/v1.0.0.tar.gz
-	sha256sums = 77c8c7bfc0414f32e212409a6ef77f4691d2f66924c8aeba8dbb09df61e662ab
+	sha256sums = 378c48886ad08a1df8e6edf8fb6fc9bfe76cbabec7c8b17265ee804738f6bb19
 
 pkgname = linux-achievements
